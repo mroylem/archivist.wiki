@@ -11,4 +11,5 @@ Ce projet tant à étudié la pratique de l'archivage au travers des archives.
 Table des matières
 
 ### Phase d'exploratoire
-[Listes des Archivistes](https://github.com/mroylem/archivist/wiki/Phase-exploratoire)
+* [Problématique et questionnement](https://github.com/mroylem/archivist/wiki/Probl%C3%A9matique-et-questionnement)
+* [Listes des Archivistes](https://github.com/mroylem/archivist/wiki/Phase-exploratoire)

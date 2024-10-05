@@ -12,4 +12,4 @@ Table des matières
 
 ### Phase d'exploratoire
 * [Problématique et questionnement](https://github.com/mroylem/archivist/wiki/Probl%C3%A9matique-et-questionnement)
-* [Listes des Archivistes](https://github.com/mroylem/archivist/wiki/Phase-exploratoire)
+* [Listes des archivistes](https://github.com/mroylem/archivist/wiki/Phase-exploratoire)

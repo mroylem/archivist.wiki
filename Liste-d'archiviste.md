@@ -28,6 +28,6 @@
 * Autre
 >* [Notice de la catégorie "Archiviste"](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste)
 
-*  Listes des archives spécialisés
+*  Listes des archivistes spécialisés
 
 >* [Archiviste paléographe](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_pal%C3%A9ographe)

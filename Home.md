@@ -1,6 +1,6 @@
 # L'essor de la discipline archivistique dans la francophonie du XIXème au XXème siècle
 
-Ce projet tant à étudié la pratique de l'archivage au travers des archives.
+Ce projet tant à étudié la pratique de l'archivage au travers des personnes.
 
 ***
 

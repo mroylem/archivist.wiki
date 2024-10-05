@@ -1,6 +1,6 @@
 # Archivistes
 
-## Liste des Archiviste par pays
+## Liste par pays
 
 ### Suisse
 * [Liste ''Archiviste suisse"](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_suisse)

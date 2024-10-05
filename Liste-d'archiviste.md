@@ -1,5 +1,3 @@
-# Liste d'archivistes
-
 ### Archivistique
 > * [Archivistique](https://fr.wikipedia.org/wiki/Archivistique)
 > * [Archival science](https://en.wikipedia.org/wiki/Archival_science)

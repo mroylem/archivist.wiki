@@ -1,10 +1,15 @@
 ### Archivistique
-> * [Archivistique](https://fr.wikipedia.org/wiki/Archivistique)
-> * [Archival science](https://en.wikipedia.org/wiki/Archival_science)
+ * [Archivistique](https://fr.wikipedia.org/wiki/Archivistique)
+ * [Archival science](https://en.wikipedia.org/wiki/Archival_science)
+
+### Archivage et _Records Management_
+ * [Archivage](https://fr.wikipedia.org/wiki/Archivage)
+ * [Records management (Français)](https://en.wikipedia.org/wiki/Records_management)
+ * [Records managements (English)](https://en.wikipedia.org/wiki/Records_management)
 
 ### Archiviste (définition)
-> * [Archiviste](https://fr.wikipedia.org/wiki/Archiviste)
-> * [Archivist](https://en.wikipedia.org/wiki/Archivist)
+ * [Archiviste](https://fr.wikipedia.org/wiki/Archiviste)
+ * [Archivist](https://en.wikipedia.org/wiki/Archivist)
 
 ### Liste des archivistes par pays
 

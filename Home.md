@@ -8,7 +8,7 @@ Ce projet tant à étudié la pratique de l'archivage au travers des archives.
 
 ***
 
-### Table des matières
+Table des matières
 
-
+### Phase d'exploratoire
 [Listes des Archivistes](https://github.com/mroylem/archivist/wiki/Phase-exploratoire)

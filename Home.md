@@ -1,6 +1,12 @@
 # L'essor de la discipline archivistique dans la francophonie du XIXème au XXème siècle
 
-Je m'intéresse aux archivistes (et archivistes paléographes) francophones.
+Ce projet tant à étudié la pratique de l'archivage au travers des archives.
+
+***
+
+## Système d'information
+
+***
 
 ### Table des matières
 

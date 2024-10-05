@@ -1,22 +1,30 @@
-# Archivistes
+# Liste d'archivistes
 
-## Liste par pays
+### Archivistique
+> * [Archivistique](https://fr.wikipedia.org/wiki/Archivistique)
+> * [Archival science](https://en.wikipedia.org/wiki/Archival_science)
 
-### Suisse
-* [Archiviste suisse](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_suisse)
+### Archiviste (définition)
+> * [Archiviste](https://fr.wikipedia.org/wiki/Archiviste)
+> * [Archivist](https://en.wikipedia.org/wiki/Archivist)
 
-### France
-* [Archiviste français](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_fran%C3%A7ais)
+### Liste des archivistes par pays
 
-### Belgique
-* [Archiviste belge](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_belge)
+* Suisse
+>*  [Archiviste suisse](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_suisse)
 
-### Canada
-* [Archiviste canadien](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_canadien)
+* France
+>* [Archiviste français](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_fran%C3%A7ais)
 
-### Autre
-* [Notice de la catégorie "Archiviste"](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste)
+* Belgique
+>* [Archiviste belge](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_belge)
 
-## Listes des archives spécialisés
+* Canada
+>* [Archiviste canadien](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_canadien)
 
-* [Archiviste paléographe](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_pal%C3%A9ographe)
+* Autre
+>* [Notice de la catégorie "Archiviste"](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste)
+
+*  Listes des archives spécialisés
+
+>* [Archiviste paléographe](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_pal%C3%A9ographe)

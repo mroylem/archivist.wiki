@@ -1,3 +1,11 @@
+# Problématique
+
+
+***
+
+
+# Question de recherche
+
 Voici quelques questions que je me pose après avoir consulté différentes notices :
 
 * Quels étaient l'origine sociale de ces personnes ?

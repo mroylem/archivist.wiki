@@ -3,20 +3,23 @@
 * nom
 * date de naissance
 * lieu de naissance
+* genre
 * origine
 * formation
 * occupation
-* publications
+
 ### Organisation
 * nom
 * type
-* siège
-* fondation
+* service
+* année de fonction
+
 ### Lieu
 * nom
 * type
 * coordonnées géographiques
-### Oeuvre
+
+### Publication
 * référence bibliographique
 * année de publication
 * lieu de publication

@@ -4,7 +4,7 @@
 * date de naissance
 * lieu de naissance
 * genre
-* origine
+* nationalité
 * origine parent 1
 * origine parent 2
 * postes des parents

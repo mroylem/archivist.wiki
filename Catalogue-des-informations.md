@@ -5,14 +5,17 @@
 * lieu de naissance
 * genre
 * origine
+* origine parent 1
+* origine parent 2
+* postes des parents
 * formation
 * occupation
 
 ### Organisation
 * nom
 * type
-* service
-* année de fonction
+* année de prise de fonction
+* année de fin de fonction
 
 ### Lieu
 * nom

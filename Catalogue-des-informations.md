@@ -7,15 +7,20 @@
 * nationalité
 * origine parent 1
 * origine parent 2
-* postes des parents
-* formation
+* occupation des parents
 * occupation
 
-### Organisation
+### Formation
 * nom
+* type
+* lieu géographique
+
+### Fonction
+* fonction
 * type
 * année de prise de fonction
 * année de fin de fonction
+* nombre de titre différent
 
 ### Lieu
 * nom

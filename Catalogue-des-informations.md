@@ -5,8 +5,7 @@
 * lieu de naissance
 * genre
 * nationalité
-* origine parent 1
-* origine parent 2
+* parents
 * occupation des parents
 * occupation
 

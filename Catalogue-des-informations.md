@@ -9,7 +9,7 @@
 ### Relation
 * Nature
 * Personne 1 (fk)
-* Personne 2(fk)
+* Personne 2 (fk)
 
 ### Formation
 * nom

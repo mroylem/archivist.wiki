@@ -6,7 +6,7 @@
 * genre
 * nationalité
 
-### Relation
+### Relation entre personne
 * Nature
 * Personne 1 (fk)
 * Personne 2 (fk)

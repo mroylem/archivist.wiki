@@ -31,6 +31,7 @@
 ### Publication
 * auteur
 * référence bibliographique
+* thème ou domaine d'étude
 * année de publication
 * lieu de publication
 

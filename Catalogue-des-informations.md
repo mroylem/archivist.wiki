@@ -2,6 +2,7 @@
 ### Personne
 * nom
 * date de naissance
+* date de mort
 * lieu de naissance
 * genre
 * nationalité

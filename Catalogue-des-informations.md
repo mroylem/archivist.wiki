@@ -5,21 +5,22 @@
 * lieu de naissance
 * genre
 * nationalité
-* parents
-* occupation des parents
-* occupation
+
+### Relation
+* Nature
+* Personne 1 (fk)
+* Personne 2(fk)
 
 ### Formation
 * nom
 * type
-* lieu géographique
+* lieu géographique (fk)
 
-### Fonction
+### Prise de fonction
 * fonction
 * type
 * année de prise de fonction
 * année de fin de fonction
-* nombre de titre différent
 
 ### Lieu
 * nom
@@ -27,6 +28,7 @@
 * coordonnées géographiques
 
 ### Publication
+* auteur
 * référence bibliographique
 * année de publication
 * lieu de publication
@@ -36,7 +38,9 @@
 N.B. Il n'y a ici que quelques exemples, généralement le domaine des relations est le plus riche et important
 
 * personne est née dans lieu
-* personne est élève de personne
-* personne est membre de organisation
-* oeuvre a pour auteur personne
-* oeuvre a lieu de publication
+* relation lie une personne à une autre
+* personne a une ou plusieurs prise de fonction
+* une prise de fonction a un lieu
+* formation a un lieu
+* publication a pour auteur personne
+* publication a un lieu

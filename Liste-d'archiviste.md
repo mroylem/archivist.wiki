@@ -1,4 +1,4 @@
-### Archivistique
+### Archivistique (discipline)
  * [Archivistique](https://fr.wikipedia.org/wiki/Archivistique)
  * [Archival science](https://en.wikipedia.org/wiki/Archival_science)
 

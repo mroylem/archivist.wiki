@@ -29,7 +29,7 @@
 * coordonnées géographiques
 
 ### Publication
-* auteur
+* fonds ou articles publiés
 * référence bibliographique
 * thème ou domaine 
 * année de publication

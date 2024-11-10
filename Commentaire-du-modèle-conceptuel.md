@@ -66,7 +66,7 @@ Les œuvres, fonds ou publications scientifiques produites par la personne. C'es
 
 ### Propriété production
 
-référence bibliographique, année de publication.
+Référence bibliographique, année de publication.
 
 ***
 
@@ -76,13 +76,13 @@ La thématique ou le domaine dans lequel la production documentaire se classe. C
 
 ### Propriété
 
-nom, domaine
+Nom, domaine
 
 ***
 
 # Geographical place
 
-un lieu géographique. C'est une classe objet (persistent item).
+Un lieu géographique. C'est une classe objet (persistent item).
 
 ### Propriété
 

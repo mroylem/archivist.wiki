@@ -1,5 +1,9 @@
 Ce modèle est issu de la transcription sous forme relationnelle du modèle conceptuel
 
+
+***
+
+
 person(pk_person, name, gender, death_date, nationaltiy)
 
 birth(pk_birth, date_of_birth,fk_person,fk_geographical_place)

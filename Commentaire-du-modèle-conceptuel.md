@@ -30,7 +30,7 @@ Nature de la relation, définition. Il s'agit d'une classe objet (persistent ite
 
 ***
 
-#Education
+# Education
 
 L'institution qui a éduqué (formé) la personne. C'est une classe temporalité (temporal item).
 
@@ -70,20 +70,20 @@ référence bibliographique, année de publication.
 
 ***
 
-#Theme
+# Theme
 
 La thématique ou le domaine dans lequel la production documentaire se classe. C'est une classe objet (persistent item).
 
-###Propriété
+### Propriété
 
 nom, domaine
 
 ***
 
-#Geographical place
+# Geographical place
 
 un lieu géographique. C'est une classe objet (persistent item).
 
-###Propriété
+### Propriété
 
 Nom, définition, latitude, longitude.

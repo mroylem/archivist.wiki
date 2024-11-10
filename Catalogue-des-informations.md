@@ -8,16 +8,15 @@
 * nationalité
 
 ### Relation entre personne
-* Nature
-* Personne 1
-* Personne 2
+* nature
+* définition
 
 ### Formation
 * nom
 * type
 * lieu géographique
 
-### Prise de fonction
+### Fonction
 * fonction
 * type
 * année de prise de fonction
@@ -40,9 +39,10 @@
 N.B. Il n'y a ici que quelques exemples, généralement le domaine des relations est le plus riche et important
 
 * personne est née dans lieu
-* relation lie une personne à une autre
+* relation est composée de deux personnes
 * personne a une ou plusieurs prise de fonction
-* une prise de fonction a un lieu
+* une prise de fonction est lié à une organisation
+* une organisation se situe dans un lieu
 * formation a un lieu
 * publication a pour auteur personne
 * publication a un lieu

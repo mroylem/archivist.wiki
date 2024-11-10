@@ -9,13 +9,13 @@
 
 ### Relation entre personne
 * Nature
-* Personne 1 (fk)
-* Personne 2 (fk)
+* Personne 1
+* Personne 2
 
 ### Formation
 * nom
 * type
-* lieu géographique (fk)
+* lieu géographique
 
 ### Prise de fonction
 * fonction

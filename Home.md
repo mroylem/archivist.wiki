@@ -2,8 +2,6 @@
 
 Ce projet vise à étudier la pratique de l'archivage au travers des personnes.
 
-***
-
 ## Système d'information
 
 ***
@@ -11,13 +9,12 @@ Ce projet vise à étudier la pratique de l'archivage au travers des personnes.
 Table des matières
 
 ### Phase d'exploratoire
+
 * [Problématique et questionnement](https://github.com/mroylem/archivist/wiki/Probl%C3%A9matique-et-questionnement)
 * [Listes des archivistes](https://github.com/mroylem/archivist/wiki/Liste-d'archiviste)
 * [Catalogue des informations](https://github.com/mroylem/archivist/wiki/Catalogue-des-informations)
 
-## Base de donnée
+### Base de donnée
 
-***
-
-*[Modèle logique ou relationnel](https://github.com/mroylem/archivist/wiki/Mod%C3%A8le-logique-ou-relationnel)
-*[Commentaire du modèle conceptuel](https://github.com/mroylem/archivist/wiki/Commentaire-du-mod%C3%A8le-conceptuel)
+* [Modèle logique ou relationnel](https://github.com/mroylem/archivist/wiki/Mod%C3%A8le-logique-ou-relationnel)
+* [Commentaire du modèle conceptuel](https://github.com/mroylem/archivist/wiki/Commentaire-du-mod%C3%A8le-conceptuel)

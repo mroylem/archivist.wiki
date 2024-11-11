@@ -1,6 +1,6 @@
 Ce document contient le commentaire, avec exemples, du modèle conceptuel.
 
-# Person
+## Person
 
 Tout être humain.
 
@@ -10,7 +10,7 @@ Nom standard, le genre, la date de mort, la nationalité. Il s'agit d'une classe
 
 ***
 
-# Birth
+## Birth
 
 La naissance d'une personne.
 
@@ -20,7 +20,7 @@ Date de naissance. Il s'agit d'une classe d'objet (persistent item).
 
 ***
 
-# Relantionship
+## Relantionship
 
 Le type de relation entre deux personnes.
 
@@ -30,9 +30,9 @@ Nature de la relation, définition. Il s'agit d'une classe objet (persistent ite
 
 ***
 
-# Education
+## Education
 
-L'institution qui a éduqué (formé) la personne. C'est une classe temporalité (temporal item).
+L'institution qui a éduqué (formé) la personne. C'est une classe temporalité (temporal entity).
 
 ### Propriété
 
@@ -40,17 +40,26 @@ Nom, type, définition.
 
 ***
 
-# Employment period
+## Employment period
 
-Une fonction, un emploi occupé par la personne durant une période donnée. Il s'agit d'une classe temporalité (temporal item).
+Une fonction, un emploi occupé par la personne durant une période donnée. Il s'agit d'une classe temporalité (temporal entity).
 
 ### Propriétés
 
-Poste, définition du poste, type de poste, année de prise de fonction, année de fin de fonction.
+Année de prise de fonction, année de fin de fonction.
+
+***
+## Occupation
+
+Le poste occupé par la personne. Il s'agit d'une classe temporalité (temporal entity)
+
+### Propriété
+
+Poste, définition du poste, type de poste
 
 ***
 
-# Organisation
+## Organisation
 
 L'institution qui emploi la personne. Il s'agit d'une classe objet (persistent item).
 
@@ -60,7 +69,7 @@ Nom, définition.
 
 ***
 
-# Documentary production
+## Documentary production
 
 Les œuvres, fonds ou publications scientifiques produites par la personne. C'est une classe objet (persistent item).
 
@@ -70,7 +79,7 @@ Référence bibliographique, année de publication.
 
 ***
 
-# Theme
+## Theme
 
 La thématique ou le domaine dans lequel la production documentaire se classe. C'est une classe objet (persistent item).
 
@@ -80,7 +89,7 @@ Nom, domaine
 
 ***
 
-# Geographical place
+## Geographical place
 
 Un lieu géographique. C'est une classe objet (persistent item).
 

@@ -14,7 +14,9 @@ person_educations(pk_person_educations, fk_person, fk_education)
 
 education(fk_education, name, type, definition, fk_geographical_place)
 
-employment_period(pk_employment_period, office, definition, type, year_of_taking_office, year_of_ending_term, fk_person, fk_organisation)
+employment_period(pk_employment_period, year_of_taking_office, year_of_ending_term, fk_person, fk_organisation, fk_occupation)
+
+occupation(pk_occupation, type, definition, name)
 
 organisation(pk_organisation, name, definition, fk_geographical_place)
 

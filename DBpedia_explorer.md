@@ -34,28 +34,24 @@ Test 1 : Listing
 `PREFIX dbo: <http://dbpedia.org/ontology/>`
 `PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
 
-
-`SELECT DISTINCT ?person `
-WHERE
+`SELECT DISTINCT ?person ?birthYear ?birthDate `
+`WHERE`
 `{`
-
 `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
-
 `UNION`
-
 `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
-
 `UNION`
-
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
+`UNION`
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
+`UNION`
 `{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
 
-`UNION`
-
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
-
-`UNION`
-
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
+`OPTIONAL `
+`{ `
+               `?person dbo:birthDate | dbo:birthYear ?birthDate .`
+               `}`
+`BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)`
 `}`
-
+`ORDER BY ?birthYear`
 

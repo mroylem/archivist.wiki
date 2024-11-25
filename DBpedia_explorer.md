@@ -36,6 +36,7 @@ Test 1 : Listing
 
 
 `SELECT DISTINCT ?person `
+WHERE
 `{`
 
 `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`

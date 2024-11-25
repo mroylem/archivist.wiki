@@ -29,32 +29,32 @@
 
 Test 1 : Listing
 
-PREFIX dbr: <http://dbpedia.org/resource/>
-PREFIX dbp: <http://dbpedia.org/property/>
-PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
+`PREFIX dbr: <http://dbpedia.org/resource/>`
+`PREFIX dbp: <http://dbpedia.org/property/>`
+`PREFIX dbo: <http://dbpedia.org/ontology/>`
+`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
 
 
-SELECT DISTINCT ?person 
-{
+`SELECT DISTINCT ?person `
+`{`
 
-{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
 
-UNION
+`UNION`
 
-{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
 
-UNION
+`UNION`
 
-{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
 
-UNION
+`UNION`
 
-{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
 
-UNION
+`UNION`
 
-{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}
-}
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
+`}`
 
 

@@ -27,4 +27,19 @@
 
 ***
 
+Test 1 : 
+
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
+
+
+SELECT DISTINCT ?person 
+{
+
+?person dbo:wikiPageWikiLink dbc:Archiviste_suisse
+
+}
+
 

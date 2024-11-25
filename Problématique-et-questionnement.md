@@ -1,6 +1,6 @@
 # Problématique
 
-La discipline archivistique, bien qu’ancienne, prend une forme nouvelle au XIXe siècle, puis évolue, se structure et s’institutionnalise tout au long de la période contemporaine. Cet essor est perceptible dans de nombreuses sociétés occidentales, cependant nous allons limité notre étude à la francophonie. Principalement en Suisse, Belgique, Canada (Québec) et France.
+La discipline archivistique, bien qu’ancienne, prend une forme nouvelle au XIXe siècle, puis évolue, se structure et s’institutionnalise tout au long de la période contemporaine. Nous allons limité notre étude à la francophonie. Principalement en Suisse, Belgique, Canada (Québec) et France.
 
 Ce projet vise à tracer un portrait de l’évolution de la discipline archivistique en adoptant une démarche exploratoire et prosopographique, enrichie d'une approche d'histoire sociale. Nous chercherons à proposer un modèle structurant le [champ](https://fr.wikipedia.org/wiki/Champ_(sociologie)) de [l'archivistique](https://fr.wikipedia.org/wiki/Archivistique), en représentant les positions relatives des agents, leurs affiliations institutionnelles et les relations entre ces organisations. Une analyse de l’évolution de cette structure dans le temps sera également entreprise. Aussi, dans le cadre de l'approche prosopographique, nous recueillerons de manière systématique les caractéristiques des agents (genre, parcours académique, origines, publications, fonds, etc.) afin de constituer leurs profils biographiques et leur trajectoire professionnelle.
 

@@ -1,6 +1,6 @@
 # L'essor de la discipline archivistique dans la francophonie du XIXème au XXème siècle
 
-Ce projet vise à étudier la pratique de l'archivage au travers des personnes.
+Ce projet vise à tracer un portrait de l’évolution de la discipline archivistique durant le XIXème et le XXème siècle dans la francophonie. Principalement en Suisse, Belgique, Canada (Québec) et France.
 
 ## Système d'information
 

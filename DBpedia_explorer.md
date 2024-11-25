@@ -1,4 +1,4 @@
-# Le point de départ: Wikpedia
+## Le point de départ: Wikpedia
 
 ***
 
@@ -23,7 +23,7 @@
 
 >* [Archiviste paléographe](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Archiviste_pal%C3%A9ographe)
 
-# Requêtes d'exploration
+## Requêtes d'exploration
 
 ***
 

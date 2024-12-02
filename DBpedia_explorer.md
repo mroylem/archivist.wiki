@@ -184,4 +184,34 @@ WHERE
   }
 }
 ```
+### L'éducation 
 
+Ici, nous avons répertorié les lieux où se sont formés les différents individus de nos listes.
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
+
+SELECT DISTINCT ?person ?almaMater	
+
+WHERE
+{
+  {
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_francais}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
+  }
+  
+  OPTIONAL { 
+    ?person dbo:almaMater ?almaMater
+  }
+}
+```

@@ -32,156 +32,156 @@ Je travaille sur DPedia francophone, les requêtes sont faites ici : [https://fr
 ### Occupation : Archiviste
 
 * La liste des Archivistes ci-dessous :  
+````
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
 
-`PREFIX dbr: <http://dbpedia.org/resource/>`
-`PREFIX dbp: <http://dbpedia.org/property/>`
-`PREFIX dbo: <http://dbpedia.org/ontology/>`
-`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
+SELECT DISTINCT ?person ?birthYear ?birthDate 
+WHERE
+{
+{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}
+UNION
+{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}
+UNION
+{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+UNION
+{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}
+UNION
+{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
 
-`SELECT DISTINCT ?person ?birthYear ?birthDate `
-`WHERE`
-`{`
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
-`UNION`
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
-`UNION`
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
-`UNION`
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
-`UNION`
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
-
-`OPTIONAL `
-`{ `
-               `?person dbo:birthDate | dbo:birthYear ?birthDate .`
-               `}`
-`BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)`
-`}`
-`ORDER BY ?birthYear`
-
+OPTIONAL 
+{ 
+               ?person dbo:birthDate | dbo:birthYear ?birthDate .
+               }
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+}
+ORDER BY ?birthYear
+````
 * Cette requête liste 630 Archivistes présents dans les listes cités plus haut.
 * Certaines personnes n'ont pas leur date de naissance et le lieu de naissance notifié dans la liste. Cependant, cette dernière est présente dans les fiches DPedia de chaque Archiviste.
+```
+PREFIX dbr: <http://dbpedia.org/resource/> 
+PREFIX dbp: <http://dbpedia.org/property/> 
+PREFIX dbo: <http://dbpedia.org/ontology/> 
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
 
-`PREFIX dbr: <http://dbpedia.org/resource/> `
-`PREFIX dbp: <http://dbpedia.org/property/> `
-`PREFIX dbo: <http://dbpedia.org/ontology/> `
-`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
-
-`SELECT (COUNT(*) as  ?effectif )`
-`WHERE`
- `{`
- `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse} `
-`UNION`
- `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais} `
-`UNION `
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
- `UNION `
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien} `
-`UNION `
-`{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
-`}`
-
+SELECT (COUNT(*) as  ?effectif )
+WHERE
+ {
+ {?person dbo:wikiPageWikiLink dbc:Archiviste_suisse} 
+UNION
+ {?person dbo:wikiPageWikiLink dbc:Archiviste_francais} 
+UNION 
+{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+ UNION 
+{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien} 
+UNION 
+{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
+}
+```
 ### Effectif de la population
 
 * Nous avons répertorié les lieux de naissance de nos objets.
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
 
-`PREFIX dbr: <http://dbpedia.org/resource/>`
-`PREFIX dbp: <http://dbpedia.org/property/>`
-`PREFIX dbo: <http://dbpedia.org/ontology/>`
-`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
-
-`SELECT DISTINCT ?person ?birthPlace`
-`WHERE`
-`{`
-  `{`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
-  `}`
+SELECT DISTINCT ?person ?birthPlace
+WHERE
+{
+  {
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_francais}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
+ }
   
-  `OPTIONAL { `
-    `?person dbo:birthPlace ?birthPlace .`
-  `}`
-`}`
-
+  OPTIONAL { 
+    ?person dbo:birthPlace ?birthPlace .
+  }
+}
+```
 ### Appartenance à une organistation
 
 Nous avons effectué une requête pour mettre en évidence les organisations auxquelles les archivistes appartenaient.
 
 Malheureusement, la colonne organisation est vide en réalisant cette requête :
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
 
-`PREFIX dbr: <http://dbpedia.org/resource/>`
-`PREFIX dbp: <http://dbpedia.org/property/>`
-`PREFIX dbo: <http://dbpedia.org/ontology/>`
-`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
-
-`SELECT DISTINCT ?person ?organization`
-`WHERE`
-`{`
-  `{`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
-  `}`
+SELECT DISTINCT ?person ?organization
+WHERE
+{
+  {
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_francais}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
+ }
   
-  `OPTIONAL { `
-    `?person dbo:memberOf ?organization .`
-  `}`
-  `OPTIONAL { `
-    `?person dbo:affiliation ?organization .`
-  `}`
-  `OPTIONAL { `
-    `?person dbo:organisation ?organization .`
-  `}`
-`}`
+  OPTIONAL { 
+    ?person dbo:memberOf ?organization .
+  }
+  OPTIONAL { 
+    ?person dbo:affiliation ?organization .
+  }
+  OPTIONAL { 
+    ?person dbo:organisation ?organization .
+  }
+}
 
-
+```
 * En rajoutant la mention `dbo:employer` plus de résultats apparaissent. 
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
 
-`PREFIX dbr: <http://dbpedia.org/resource/>`
-`PREFIX dbp: <http://dbpedia.org/property/>`
-`PREFIX dbo: <http://dbpedia.org/ontology/>`
-`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
-
-`SELECT DISTINCT ?person ?organization ?employer`
-`WHERE`
-`{`
-  `{`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
-    `UNION`
-    `{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
-  `}`
+SELECT DISTINCT ?person ?organization ?employer
+WHERE
+{
+  {
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_francais}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
+  }
   
-  `OPTIONAL { `
-    `?person dbo:memberOf ?organization .`
-  `}`
-  `OPTIONAL { `
-    `?person dbo:affiliation ?organization .`
-  `}`
-  `OPTIONAL { `
-    `?person dbo:organisation ?organization .`
-  `}`
-  `OPTIONAL { `
-    `?person dbo:employer ?employer .`
-  `}`
-`}`
-
+  OPTIONAL { 
+    ?person dbo:memberOf ?organization .
+  }
+  OPTIONAL { 
+    ?person dbo:affiliation ?organization .
+  }
+  OPTIONAL { 
+    ?person dbo:organisation ?organization .
+  }
+  OPTIONAL { 
+    ?person dbo:employer ?employer .
+  }
+}
+```
 

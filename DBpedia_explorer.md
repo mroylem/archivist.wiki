@@ -25,6 +25,8 @@
 
 ## Requêtes d'exploration
 
+Je travaille sur DPedia francophone, les requêtes sont faites ici : [https://fr.dbpedia.org/sparql](https://fr.dbpedia.org/sparql)
+
 ***
 
 ### Occupation : Archiviste
@@ -111,4 +113,74 @@
 ### Appartenance à une organistation
 
 * Nous avons réalisé une requête afin de mettre en valeur les organisations dont faisaient partie les archivistes.
+
+Malheureusement, la colonne organisation est vide en réalisant cette requête :
+
+`PREFIX dbr: <http://dbpedia.org/resource/>`
+`PREFIX dbp: <http://dbpedia.org/property/>`
+`PREFIX dbo: <http://dbpedia.org/ontology/>`
+`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
+
+`SELECT DISTINCT ?person ?organization`
+`WHERE`
+`{`
+  `{`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
+  `}`
+  
+  `OPTIONAL { `
+    `?person dbo:memberOf ?organization .`
+  `}`
+  `OPTIONAL { `
+    `?person dbo:affiliation ?organization .`
+  `}`
+  `OPTIONAL { `
+    `?person dbo:organisation ?organization .`
+  `}`
+`}`
+
+
+* En rajoutant la mention `dbo:employer` plus de résultats apparaissent. 
+`PREFIX dbr: <http://dbpedia.org/resource/>`
+`PREFIX dbp: <http://dbpedia.org/property/>`
+`PREFIX dbo: <http://dbpedia.org/ontology/>`
+`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
+
+`SELECT DISTINCT ?person ?organization ?employer`
+`WHERE`
+`{`
+  `{`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
+  `}`
+  
+  `OPTIONAL { `
+    `?person dbo:memberOf ?organization .`
+  `}`
+  `OPTIONAL { `
+    `?person dbo:affiliation ?organization .`
+  `}`
+  `OPTIONAL { `
+    `?person dbo:organisation ?organization .`
+  `}`
+  `OPTIONAL { `
+    `?person dbo:employer ?employer .`
+  `}`
+`}`
+
 

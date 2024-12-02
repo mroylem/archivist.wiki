@@ -112,7 +112,7 @@ Je travaille sur DPedia francophone, les requêtes sont faites ici : [https://fr
 
 ### Appartenance à une organistation
 
-* Nous avons réalisé une requête afin de mettre en valeur les organisations dont faisaient partie les archivistes.
+Nous avons effectué une requête pour mettre en évidence les organisations auxquelles les archivistes appartenaient.
 
 Malheureusement, la colonne organisation est vide en réalisant cette requête :
 
@@ -149,6 +149,7 @@ Malheureusement, la colonne organisation est vide en réalisant cette requête :
 
 
 * En rajoutant la mention `dbo:employer` plus de résultats apparaissent. 
+
 `PREFIX dbr: <http://dbpedia.org/resource/>`
 `PREFIX dbp: <http://dbpedia.org/property/>`
 `PREFIX dbo: <http://dbpedia.org/ontology/>`

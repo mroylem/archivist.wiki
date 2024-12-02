@@ -81,6 +81,42 @@ UNION
 {?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
 }
 ```
+* Si je demande la liste des Archivistes avec leur URI, date de naissance et nom avec ``label``, je ne retrouve que 110 Archivistes.
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT DISTINCT ?person ?birthYear (str(?label) AS ?name)
+WHERE {
+  {
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_francais}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
+  }
+
+  ?person a dbo:Person .
+  ?person dbp:birthDate | dbo:birthDate ?birthDate .
+  ?person rdfs:label ?label .
+
+  BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+
+  FILTER((?birthYear >= 1820) && LANG(?label) = "fr")
+}
+
+ORDER BY ?person
+```
+
 ### Effectif de la population
 
 * Nous avons répertorié les lieux de naissance de nos objets.

@@ -32,7 +32,7 @@ Je travaille sur DBpedia francophone, les requêtes sont faites ici : [https://f
 ### Occupation : Archiviste
 
 * La liste des Archivistes ci-dessous :  
-````
+```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
@@ -58,7 +58,7 @@ OPTIONAL
 BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
 }
 ORDER BY ?birthYear
-````
+```
 * Cette requête liste 630 Archivistes présents dans les listes cités plus haut.
 * Certaines personnes n'ont pas leur date de naissance et le lieu de naissance notifié dans la liste. Cependant, cette dernière est présente dans les fiches DPedia de chaque Archiviste.
 ```

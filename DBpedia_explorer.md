@@ -27,7 +27,9 @@
 
 ***
 
-Test 1 : Listing
+### Occupation : Archiviste
+
+* La liste des Archivistes ci-dessous :  
 
 `PREFIX dbr: <http://dbpedia.org/resource/>`
 `PREFIX dbp: <http://dbpedia.org/property/>`
@@ -54,4 +56,59 @@ Test 1 : Listing
 `BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)`
 `}`
 `ORDER BY ?birthYear`
+
+* Cette requête liste 630 Archivistes présents dans les listes cités plus haut.
+* Certaines personnes n'ont pas leur date de naissance et le lieu de naissance notifié dans la liste. Cependant, cette dernière est présente dans les fiches DPedia de chaque Archiviste.
+
+`PREFIX dbr: <http://dbpedia.org/resource/> `
+`PREFIX dbp: <http://dbpedia.org/property/> `
+`PREFIX dbo: <http://dbpedia.org/ontology/> `
+`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
+
+`SELECT (COUNT(*) as  ?effectif )`
+`WHERE`
+ `{`
+ `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse} `
+`UNION`
+ `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais} `
+`UNION `
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
+ `UNION `
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien} `
+`UNION `
+`{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
+`}`
+
+### Effectif de la population
+
+* Nous avons répertorié les lieux de naissance de nos objets.
+
+`PREFIX dbr: <http://dbpedia.org/resource/>`
+`PREFIX dbp: <http://dbpedia.org/property/>`
+`PREFIX dbo: <http://dbpedia.org/ontology/>`
+`PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>`
+
+`SELECT DISTINCT ?person ?birthPlace`
+`WHERE`
+`{`
+  `{`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_francais}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_belge}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}`
+    `UNION`
+    `{?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}`
+  `}`
+  
+  `OPTIONAL { `
+    `?person dbo:birthPlace ?birthPlace .`
+  `}`
+`}`
+
+### Appartenance à une organistation
+
+* Nous avons réalisé une requête afin de mettre en valeur les organisations dont faisaient partie les archivistes.
 

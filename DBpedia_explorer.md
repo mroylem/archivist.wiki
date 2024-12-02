@@ -25,7 +25,7 @@
 
 ## Requêtes d'exploration
 
-Je travaille sur DPedia francophone, les requêtes sont faites ici : [https://fr.dbpedia.org/sparql](https://fr.dbpedia.org/sparql)
+Je travaille sur DBpedia francophone, les requêtes sont faites ici : [https://fr.dbpedia.org/sparql](https://fr.dbpedia.org/sparql)
 
 ***
 

@@ -119,7 +119,7 @@ ORDER BY ?person
 
 ### Effectif de la population
 
-* Nous avons répertorié les lieux de naissance de nos objets.
+* Nous avons répertorié les lieux de naissance de nos individus.
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
@@ -150,7 +150,7 @@ WHERE
 
 Nous avons effectué une requête pour mettre en évidence les organisations auxquelles les archivistes appartenaient.
 
-Malheureusement, la colonne organisation est vide en réalisant cette requête :
+Malheureusement, la colonne organisation est vide :
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
@@ -184,7 +184,7 @@ WHERE
 }
 
 ```
-* En rajoutant la mention `dbo:employer` plus de résultats apparaissent. 
+* En rajoutant la mention `dbo:employer` plus de résultats apparaissent. Mais des lignes restent vides.
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
@@ -222,7 +222,7 @@ WHERE
 ```
 ### L'éducation 
 
-Ici, nous avons répertorié les lieux où se sont formés les différents individus de nos listes.
+Ici, nous avons répertorié les lieux où se sont formés les différents individus de nos listes. Cette catégorie est étonnamment complète.
 
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>

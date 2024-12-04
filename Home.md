@@ -22,3 +22,4 @@ Table des matières
 ### Récupération et analyse de données existantes
 
 * [DBpedia_explorer](https://github.com/mroylem/archivist/wiki/DBpedia_explorer)
+* [Base de donnée SQL et Import des données DBpedia](https://github.com/mroylem/archivist/wiki/Base-de-donn%C3%A9e-SQL-et-Import-des-donn%C3%A9es-depuis-DBpedia)

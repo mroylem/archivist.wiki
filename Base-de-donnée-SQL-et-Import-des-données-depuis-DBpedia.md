@@ -9,7 +9,7 @@ Vous trouverez donc deux bases de données dans la partie ''Code'' du Github.
 
 La première est réalisée manuellement, et fait office de premier test. Elle possède les tables du modèle conceptuel (Voir commentaire du Modèle_conceptuel) ainsi que 3 lignes représentant les informations de 3 archivistes. Deux View SQL sont aussi présente pour schématiser deux requêtes les plus courantes.
 
-### 2ème Base de donnée SQL - Données importés de DBpedia
+### 2ème Base de donnée SQL - Données importées de DBpedia
 
 La deuxième donc possède la même construction que la première, ainsi vous y trouverez les mêmes tables et les mêmes _accointements_.
 

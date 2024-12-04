@@ -1,0 +1,54 @@
+## Import DBpedia
+
+Dans le but d'importer les données depuis DBpedia dans ma base de donnée SQLite studio, j'ai procédé à un nettoyage de cette dernière.
+Vous trouverez donc deux bases de données dans la partie ''Code'' du Github.
+
+***
+
+### 1er Base de donnée SQL
+
+La première est réalisée manuellement, et fait office de premier test. Elle possède les tables du modèle conceptuel (Voir commentaire du Modèle_conceptuel) ainsi que 3 lignes représentant les informations de 3 archivistes. Deux View SQL sont aussi présente pour schématiser deux requêtes les plus courantes.
+
+### 2ème Base de donnée SQL - Données importés de DBpedia
+
+La deuxième donc possède la même construction que la première, ainsi vous y trouverez les mêmes tables et les mêmes _accointements_.
+
+Pour réaliser l'import des données depuis DBpedia, j'ai dû dans un premier temps nettoyer les données enregistrées dans la première base de donnée.
+
+Pour cela, j'ai utilisé un Script dans le logiciel DBearver, voici le script : 
+
+```
+PRAGMA foreign_keys = OFF;
+
+-- Suppression des données dans chaque table
+DELETE FROM birth ;
+DELETE FROM documentary_production ;
+DELETE FROM documentary_production_themes ;
+DELETE FROM person_documentary_productions ;
+DELETE FROM education ;
+DELETE FROM employment_period ;
+DELETE FROM geographical_place ;
+DELETE FROM occupation ;
+DELETE FROM organisation ;
+DELETE FROM person ;
+DELETE FROM person_educations ;
+DELETE FROM relationship ;
+DELETE FROM theme ;
+
+-- Réinitialisation des auto-incrémentations
+DELETE FROM sqlite_sequence WHERE name = 'birth';
+DELETE FROM sqlite_sequence WHERE name = 'documentary_production';
+DELETE FROM sqlite_sequence WHERE name = 'documentary_production_themes';
+DELETE FROM sqlite_sequence WHERE name = 'person_documentary_productions';
+DELETE FROM sqlite_sequence WHERE name = 'education';
+DELETE FROM sqlite_sequence WHERE name = 'employment_period';
+DELETE FROM sqlite_sequence WHERE name = 'geographical_place';
+DELETE FROM sqlite_sequence WHERE name = 'occupation';
+DELETE FROM sqlite_sequence WHERE name = 'organisation';
+DELETE FROM sqlite_sequence WHERE name = 'person';
+DELETE FROM sqlite_sequence WHERE name = 'person_educations';
+DELETE FROM sqlite_sequence WHERE name = 'relationship';
+DELETE FROM sqlite_sequence WHERE name = 'theme';
+
+PRAGMA foreign_keys = ON;
+```

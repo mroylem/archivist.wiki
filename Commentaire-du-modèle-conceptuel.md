@@ -6,7 +6,7 @@ Tout être humain.
 
 ### Propriétés
 
-Nom standard, le genre, la date de mort, la nationalité. Il s'agit d'une classe objet (persistent item).
+Nom standard, le genre, la date de mort, le nom de jeune fille si existant, la nationalité. Il s'agit d'une classe objet (persistent item).
 
 ***
 
@@ -16,7 +16,9 @@ La naissance d'une personne.
 
 ### Propriétés
 
-Date de naissance. Il s'agit d'une classe d'objet (persistent item).
+Date de naissance. Il s'agit d'une classe temporalité (temporal entity).
+
+La naissance 
 
 ***
 
@@ -28,6 +30,10 @@ Le type de relation entre deux personnes.
 
 Nature de la relation, définition. Il s'agit d'une classe objet (persistent item).
 
+### Relations
+
+Cela définit le type de relation que peuvent avoir deux personnes. Une relation est constituée de deux personnes.
+
 ***
 
 ## Education
@@ -37,6 +43,10 @@ L'institution qui a éduqué (formé) la personne. C'est une classe temporalité
 ### Propriété
 
 Nom, type, définition.
+
+### Relations
+
+La même _éducation _ peut être réalisée par plusieurs personnes et à différents endroits.
 
 ***
 
@@ -48,6 +58,10 @@ Une fonction, un emploi occupé par la personne durant une période donnée. Il 
 
 Année de prise de fonction, année de fin de fonction.
 
+### Relations
+
+_Employment period_ fait référence à la période durant laquelle Personne (_person_) à exercer un poste (_occupation_) dans une organisation (_organisation_)
+
 ***
 ## Occupation
 
@@ -56,6 +70,10 @@ Le poste occupé par la personne. Il s'agit d'une classe temporalité (temporal 
 ### Propriété
 
 Poste, définition du poste, type de poste
+
+### Relations
+
+Plusieurs contrats de travail ont pu être réalisés pour le même poste.
 
 ***
 
@@ -67,6 +85,10 @@ L'institution qui emploi la personne. Il s'agit d'une classe objet (persistent i
 
 Nom, définition.
 
+### Relations
+
+Plusieurs organisations peuvent être situées dans le même lieu.
+
 ***
 
 ## Documentary production
@@ -77,6 +99,10 @@ Les œuvres, fonds ou publications scientifiques produites par la personne. C'es
 
 Référence bibliographique, année de publication.
 
+### Relations
+
+Une personne peut réaliser plusieurs productions documentaires avec différents thèmes et différents lieux de publication.
+
 ***
 
 ## Theme
@@ -86,6 +112,10 @@ La thématique ou le domaine dans lequel la production documentaire se classe. C
 ### Propriété
 
 Nom, domaine
+
+### Relations
+
+Une production documentaire peut avoir un thème similaire à celui d'une autre.
 
 ***
 

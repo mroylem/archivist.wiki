@@ -1,19 +1,21 @@
 ## Import DBpedia
 
-Dans le but d'importer les données depuis DBpedia dans ma base de donnée SQLite studio, j'ai procédé à un nettoyage de cette dernière.
+Dans le but d'importer les données depuis DBpedia dans ma base de données SQLite studio, j'ai procédé à un nettoyage de cette dernière.
 Vous trouverez donc deux bases de données dans la partie ''Code'' du Github.
 
 ***
 
-### 1er Base de donnée SQL
+### 1er Base de données SQL
 
-La première est réalisée manuellement, et fait office de premier test. Elle possède les tables du modèle conceptuel (Voir commentaire du Modèle_conceptuel) ainsi que 3 lignes représentant les informations de 8 archivistes. Deux View SQL sont aussi présente pour schématiser deux requêtes les plus courantes.
+La première est réalisée manuellement, et fait office de premier test. 
 
-### 2ème Base de donnée SQL - Données importés de DBpedia
+Elle possède les tables du modèle conceptuel ou MCD (voir commentaire du [modèle conceptuel](https://github.com/mroylem/archivist/wiki/Commentaire-du-mod%C3%A8le-conceptuel)) ainsi qu'une dizaine de lignes représentant les informations de 8 archivistes. Deux vues SQL sont aussi présentes pour schématiser les deux requêtes les plus courantes.
 
-La deuxième donc possède la même construction que la première, ainsi vous y trouverez les mêmes tables et les mêmes _accointements_.
+### 2ème Base de données SQL - Données importées de DBpedia
 
-Pour réaliser l'import des données depuis DBpedia, j'ai dû dans un premier temps nettoyer les données enregistrées dans la première base de donnée.
+La deuxième, donc, possède la même construction que la première, ainsi vous y trouverez les mêmes tables et les mêmes  _accointements_.
+
+Pour réaliser l'import des données depuis DBpedia, j'ai dû dans un premier temps nettoyer les données enregistrées dans la première base de données.
 
 Pour cela, j'ai utilisé un Script dans le logiciel DBearver, voici le script : 
 

@@ -4,7 +4,7 @@ Ce modèle est issu de la transcription sous forme relationnelle du modèle conc
 ***
 
 
-person(pk_person, name, gender, death_date, nationaltiy)
+person(pk_person, name, gender, maiden name, death_date, nationaltiy)
 
 birth(pk_birth, date_of_birth,fk_person,fk_geographical_place)
 

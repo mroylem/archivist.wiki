@@ -138,6 +138,8 @@ ORDER BY ?person
 ```
 ### **4ème requête**
 
+Nous avons souhaité faire apparaître dans notre liste la nationalité de chaque individu.
+
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
@@ -173,9 +175,12 @@ WHERE {
 
 ORDER BY ?person
 ```
-### Effectif de la population
+## Effectif de la population
+
+### **5ème requête **
 
 * Nous avons répertorié les lieux de naissance de nos individus.
+
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
@@ -202,11 +207,12 @@ WHERE
   }
 }
 ```
-### Appartenance à une organistation
+## Appartenance à une organisation
 
-Nous avons effectué une requête pour mettre en évidence les organisations auxquelles les archivistes appartenaient.
+* Nous avons effectué une requête pour mettre en évidence les organisations auxquelles les archivistes appartenaient.
 
-Malheureusement, la colonne organisation est vide :
+### **6ème requête**
+
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
@@ -240,7 +246,12 @@ WHERE
 }
 
 ```
-* En rajoutant la mention `dbo:employer` plus de résultats apparaissent. Mais des lignes restent vides.
+* Malheureusement, la colonne organisation est vide 
+
+### **7ème requête**
+
+* Nous avons effectué une deuxième tentative en incluant la mention `dbo:employer`. Cette modification a entraîné l’apparition de plus de résultats. 
+
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
@@ -276,9 +287,13 @@ WHERE
   }
 }
 ```
-### L'éducation 
+* Malheureusement, cela ne résout pas entièrement notre problème, car nous avons remarqué que certaines lignes restent toujours vides.
 
-Ici, nous avons répertorié les lieux où se sont formés les différents individus de nos listes. Cette catégorie est étonnamment exhaustive.
+## L'éducation 
+
+### **8ème requête**
+
+* Ici, nous avons répertorié les lieux où chaque personne figurant sur notre liste a acquis ses compétences. Cette catégorie est étonnamment exhaustive.
 
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>

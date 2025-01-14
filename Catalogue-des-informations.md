@@ -1,3 +1,7 @@
+Voici la liste des renseignements indispensables à la réalisation de notre projet. 
+
+Cette liste peut évoluer en fonction des exigences ou des impératifs qui pourraient émerger au fil de notre démarche de recherche.
+
 ## Objets (avec leurs propriétés)
 ### Personne
 * nom

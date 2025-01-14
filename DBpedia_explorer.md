@@ -177,7 +177,7 @@ ORDER BY ?person
 ```
 ## Effectif de la population
 
-### **5ème requête **
+### 5ème requête
 
 * Nous avons répertorié les lieux de naissance de nos individus.
 

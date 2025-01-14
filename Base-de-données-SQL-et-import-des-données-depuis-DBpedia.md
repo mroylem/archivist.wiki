@@ -1,15 +1,28 @@
+## Base de données SQL
+
+Pour ce projet, nous avons élaboré une base de données qui centralise toutes les informations nécessaires pour répondre à nos diverses interrogations.
+
+Cette base de données a été développée avec l’aide du logiciel SQLite Studio. Elle respecte le modèle conceptuel que nous avons présenté plus tôt. : 
+
+* [Commentaire du modèle conceptuel](https://github.com/mroylem/archivist/wiki/Commentaire-du-mod%C3%A8le-conceptuel)
+* [Modèle logique ou relationnel](https://github.com/mroylem/archivist/wiki/Mod%C3%A8le-logique-ou-relationnel)
+
+Pour ce projet, nous avons créer deux bases de données différente. Vous trouverez une explication ci-dessous.
+
+### 1er Base de données SQL
+
+La première est réalisée manuellement, et fait office de premier test. 
+
+Elle possède les mêmes tables du modèle conceptuel ou MCD (voir commentaire du [modèle conceptuel](https://github.com/mroylem/archivist/wiki/Commentaire-du-mod%C3%A8le-conceptuel)) ainsi qu'une dizaine de lignes représentant les informations de 8 archivistes. Deux vues SQL sont aussi présentes pour schématiser les deux requêtes les plus courantes.
+
+***
+
 ## Import DBpedia
 
 Dans le but d'importer les données depuis DBpedia dans ma base de données SQLite studio, j'ai procédé à un nettoyage de cette dernière.
 Vous trouverez donc deux bases de données dans la partie ''Code'' du Github.
 
 ***
-
-### 1er Base de données SQL
-
-La première est réalisée manuellement, et fait office de premier test. 
-
-Elle possède les tables du modèle conceptuel ou MCD (voir commentaire du [modèle conceptuel](https://github.com/mroylem/archivist/wiki/Commentaire-du-mod%C3%A8le-conceptuel)) ainsi qu'une dizaine de lignes représentant les informations de 8 archivistes. Deux vues SQL sont aussi présentes pour schématiser les deux requêtes les plus courantes.
 
 ### 2ème Base de données SQL - Données importées de DBpedia
 

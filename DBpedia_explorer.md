@@ -258,7 +258,7 @@ WHERE
 ```
 ### L'éducation 
 
-Ici, nous avons répertorié les lieux où se sont formés les différents individus de nos listes. Cette catégorie est étonnamment complète.
+Ici, nous avons répertorié les lieux où se sont formés les différents individus de nos listes. Cette catégorie est étonnamment exhaustive.
 
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>

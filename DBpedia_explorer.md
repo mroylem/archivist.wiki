@@ -1,4 +1,6 @@
-## Le point de départ: Wikpedia
+## Le point de départ: Wikipédia
+
+Nous utilisons les données de Wikipédia comme source pour ce projet. Comme le montre la page dédiée, nous avons mobilisé différentes listes d’archivistes.
 
 ***
 
@@ -25,11 +27,17 @@
 
 ## Requêtes d'exploration
 
-Je travaille sur DBpedia francophone, les requêtes sont faites ici : [https://fr.dbpedia.org/sparql](https://fr.dbpedia.org/sparql)
+Comme nous traitons principalement d'individu francophone, nous sommes dans l'obligation d'utiliser DBpedia francophone. Les requêtes faites sur le DBpedia anglophone ne fonctionne tout simplement pas.
+
+Vous trouverez ici, le raccourcis pour effectuer les requêtes sont faites ici : [https://fr.dbpedia.org/sparql](https://fr.dbpedia.org/sparql)
 
 ***
 
-### Occupation : Archiviste
+## Occupation : Archiviste
+
+Dans un premier temps, nous avons cherché à obtenir une liste des Archivistes présent sur DBpedia.
+
+### **1ère requête**
 
 * La liste des Archivistes ci-dessous :  
 ```
@@ -59,8 +67,14 @@ BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
 }
 ORDER BY ?birthYear
 ```
-* Cette requête liste 630 Archivistes présents dans les listes cités plus haut.
-* Certaines personnes n'ont pas leur date de naissance et le lieu de naissance notifié dans la liste. Cependant, cette dernière est présente dans les fiches DPedia de chaque Archiviste.
+* Cette requête liste 630 archivistes.
+
+* Malheureusement, certaines personnes n'ont pas leur date de naissance et/ou leur lieu de naissance n'est pas notifié dans la liste. Le plus troublant c'est que si nous reprenons les listes Wikipédia (raccourci en haut de cette page), nous trouvons toutes ces informations. La requête ne semble pas optimale.
+
+### **2ème requête**
+
+* Après notre premier échec, nous avons procédé à une nouvelle requête. Nous avons tenté d’obtenir la liste des archivistes, y compris leur URI, leur date de naissance, leurs prénom et nom, ainsi que leur titre. Cela nous a permis d’identifier 110 personnes.
+
 ```
 PREFIX dbr: <http://dbpedia.org/resource/> 
 PREFIX dbp: <http://dbpedia.org/property/> 
@@ -81,7 +95,13 @@ UNION
 {?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
 }
 ```
-* Si je demande la liste des Archivistes avec leur URI, date de naissance et nom avec ``label``, je ne retrouve que 110 Archivistes.
+* À l’inverse de la première demande, ici, toutes les informations sont disponibles pour chacun des 110 individus.
+
+### **3ème requête**
+
+* En nous basant sur la présente liste, nous avons décidé d'affiner la recherche.
+
+* Nous avons répertorié le nom, l'année de naissance ainsi que la nationalité de nos 110 archivistes précédemment identifiés.
 
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
@@ -116,7 +136,7 @@ WHERE {
 
 ORDER BY ?person
 ```
-Ici nous avons répertorié le nom, l'année de naissance ainsi que la nationalité de nos 110 archivistes.
+### **4ème requête**
 
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>

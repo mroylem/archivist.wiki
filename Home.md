@@ -6,11 +6,13 @@
 > [!NOTE]
 > Photographie des archives du Service de renseignement de la Confédération (SRC).
 
-Ce travail est réalisé dans le cadre du cours Humanité Numérique I : Production et gestion des données à l'Université de Neuchâtel durant le semestre d'automne 2024. Il a été effectué dans le cadre de mon Master en _Patrimoine régional et Humanité numérique_ ([informations ici](https://www.unine.ch/formation/patrimoine-regional-et-humanites-numeriques) ).
+Ce travail est réalisé dans le cadre du cours Humanité Numérique I : Production et gestion des données à l'Université de Neuchâtel. Il a été effectué dans le cadre du Master en _Patrimoine régional et Humanité numérique_ ([informations ici](https://www.unine.ch/formation/patrimoine-regional-et-humanites-numeriques) ).
 
-Ce cours introduit aux méthodes et outils numériques appliqués aux sciences humaines, mettant l’accent sur les sciences historiques. Il explore les étapes du cycle de production du savoir, de la problématique à l’analyse des données. La première partie, axée sur la production et la gestion de l’information, permet d’acquérir des compétences utiles dans la recherche à l'ère du numérique. L’objectif est de comprendre ces outils, les appliquer à un projet personnel et conceptualiser le processus de production du savoir en sciences historiques.
+Ce cours à pour objectif d'introduire les étudiants aux méthodes et outils numériques appliqués aux sciences humaines et plus particulièrement les sciences historiques. Ainsi, les étudiants sont amenées à développer des compétences dans la gestion de données (de base de données), mais également dans l'extraction de données dans un environnement du web sémantique (tel que DBpedia ou Wikidata) le tout appliqué dans un cas pratique d'étude historique de leur choix.
 
-Dans ce cadre, ce projet vise à explorer l’évolution de la discipline archivistique aux XIXᵉ et XXᵉ siècles dans l’espace francophone, en s’intéressant plus particulièrement à la Suisse, la Belgique, le Canada (Québec) et la France.
+C'est dans ce cadre que nous allons explorer l’évolution de la discipline archivistique aux XIXᵉ et XXᵉ siècles dans l’espace francophone. Nous allons donc nous intéresser plus à la Suisse, la Belgique, le Canada (Québec) et la France.
+
+
 ## Méthodologie
 
 Vous trouverez les points importants que nous avons suivis pour la réalisation de ce projet ci-dessous : 

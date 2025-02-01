@@ -2,6 +2,9 @@
 
 ## Introduction
 
+![Le Service de renseignement de la Confédération (SRC)](https://media.lematin.ch/4/image/2023/11/10/aaacd796-3d78-4c3a-83d5-7396cdd21d5c.jpeg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C640%2C427&fp-x=0.5&fp-y=0.5011709601873536&s=7d778a3066a574137764f7089b9549c4)
+> [!NOTE]
+> Photographie du Service de renseignement de la Confédération (SRC).
 
 Ce projet vise à tracer un portrait de l’évolution de la discipline archivistique durant le XIXème et le XXème siècle dans la francophonie. Principalement en Suisse, en Belgique, en Canada (Québec) et en France.
 

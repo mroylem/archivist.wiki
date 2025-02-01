@@ -4,10 +4,13 @@
 
 ![Le Service de renseignement de la Confédération (SRC)](https://media.lematin.ch/4/image/2023/11/10/aaacd796-3d78-4c3a-83d5-7396cdd21d5c.jpeg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C640%2C427&fp-x=0.5&fp-y=0.5011709601873536&s=7d778a3066a574137764f7089b9549c4)
 > [!NOTE]
-> Photographie du Service de renseignement de la Confédération (SRC).
+> Photographie des archives du Service de renseignement de la Confédération (SRC).
 
-Ce projet vise à tracer un portrait de l’évolution de la discipline archivistique durant le XIXème et le XXème siècle dans la francophonie. Principalement en Suisse, en Belgique, en Canada (Québec) et en France.
+Ce travail est réalisé dans le cadre du cours Humanité Numérique I : Production et gestion des données à l'Université de Neuchâtel durant le semestre d'automne 2024. Il a été effectué dans le cadre de mon Master en _Patrimoine régional et Humanité numérique_ ([informations ici](https://www.unine.ch/formation/patrimoine-regional-et-humanites-numeriques) ).
 
+Ce cours introduit aux méthodes et outils numériques appliqués aux sciences humaines, mettant l’accent sur les sciences historiques. Il explore les étapes du cycle de production du savoir, de la problématique à l’analyse des données. La première partie, axée sur la production et la gestion de l’information, permet d’acquérir des compétences utiles dans la recherche à l'ère du numérique. L’objectif est de comprendre ces outils, les appliquer à un projet personnel et conceptualiser le processus de production du savoir en sciences historiques.
+
+Dans ce cadre, ce projet vise à explorer l’évolution de la discipline archivistique aux XIXᵉ et XXᵉ siècles dans l’espace francophone, en s’intéressant plus particulièrement à la Suisse, la Belgique, le Canada (Québec) et la France.
 ## Méthodologie
 
 Vous trouverez les points importants que nous avons suivis pour la réalisation de ce projet ci-dessous : 

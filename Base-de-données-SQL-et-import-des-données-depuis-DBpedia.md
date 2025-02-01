@@ -7,9 +7,9 @@ Cette base de données a été développée avec l’aide du logiciel SQLite Stu
 * [Commentaire du modèle conceptuel](https://github.com/mroylem/archivist/wiki/Commentaire-du-mod%C3%A8le-conceptuel)
 * [Modèle logique ou relationnel](https://github.com/mroylem/archivist/wiki/Mod%C3%A8le-logique-ou-relationnel)
 
-Pour ce projet, nous avons créer deux bases de données différente. Vous trouverez une explication ci-dessous.
+Pour ce projet, nous avons créé deux bases de données différentes. Vous trouverez une explication ci-dessous.
 
-### 1er Base de données SQL
+### 1ère Base de données SQL
 
 La première est réalisée manuellement, et fait office de premier test. 
 

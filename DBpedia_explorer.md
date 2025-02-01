@@ -321,4 +321,53 @@ WHERE
     ?person dbo:almaMater ?almaMater
   }
 }
+
+```
+### **9ème requête**
+
+Afin d'exporter notre requête au format CSV et de l'intégrer dans notre base de données, nous avons voulu afficher la liste des archivistes, leur genre, leur nationalité et leur date de décès. De la même manière que cela apparait dans notre table _Person_.
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbc: <http://fr.dbpedia.org/resource/Catégorie:>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT DISTINCT  (str(?label) AS ?name) ?gender ?death_date ?nationality
+WHERE {
+  {
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_suisse}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_francais}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_belge}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_canadien}
+    UNION
+    {?person dbo:wikiPageWikiLink dbc:Archiviste_paléographe}
+  }
+
+  
+  ?person rdfs:label ?label .
+  ?person dbp:deathDate | dbo:deathDate ?deathDate . 
+  ?person dbp:citizenship | dbo:citizenship ?citizenship .
+
+  OPTIONAL { 
+    ?citizenship rdfs:label ?nationality .
+    FILTER(LANG(?nationality) = "fr") 
+  }
+  OPTIONAL { 
+    ?person dbp:gender | dbo:gender ?gender .
+  }
+
+
+  BIND(xsd:integer(SUBSTR(STR(?deathDate), 1, 4)) AS ?death_date)
+
+  FILTER (?deathDate >= 1820 && LANG(?label) = "fr")
+
+}
+
+ORDER BY ?person
 ```

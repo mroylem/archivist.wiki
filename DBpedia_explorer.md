@@ -27,15 +27,15 @@ Nous utilisons les données de Wikipédia comme source pour ce projet. Comme le 
 
 ## Requêtes d'exploration
 
-Comme nous traitons principalement d'individu francophone, nous sommes dans l'obligation d'utiliser DBpedia francophone. Les requêtes faites sur le DBpedia anglophone ne fonctionne tout simplement pas.
+Comme nous traitons principalement d'individu francophone, nous sommes dans l'obligation d'utiliser DBpedia francophone. Les requêtes faites sur le DBpedia anglophone ne fonctionnent tout simplement pas.
 
-Vous trouverez ici, le raccourcis pour effectuer les requêtes sont faites ici : [https://fr.dbpedia.org/sparql](https://fr.dbpedia.org/sparql)
+Vous trouverez ici, le raccourci pour effectuer les requêtes ici : [https://fr.dbpedia.org/sparql](https://fr.dbpedia.org/sparql)
 
 ***
 
 ## Occupation : Archiviste
 
-Dans un premier temps, nous avons cherché à obtenir une liste des Archivistes présent sur DBpedia.
+Dans un premier temps, nous avons cherché à obtenir une liste des Archivistes présents sur DBpedia.
 
 ### **1ère requête**
 
@@ -69,7 +69,7 @@ ORDER BY ?birthYear
 ```
 * Cette requête liste 630 archivistes.
 
-* Malheureusement, certaines personnes n'ont pas leur date de naissance et/ou leur lieu de naissance n'est pas notifié dans la liste. Le plus troublant c'est que si nous reprenons les listes Wikipédia (raccourci en haut de cette page), nous trouvons toutes ces informations. La requête ne semble pas optimale.
+* Malheureusement, certaines personnes n'ont pas leur date de naissance et/ou leur lieu de naissance n'est pas notifié dans la liste. Le plus troublant c'est que, si nous reprenons les listes Wikipédia (raccourci en haut de cette page), nous trouvons toutes ces informations. La requête ne semble pas optimale.
 
 ### **2ème requête**
 

@@ -44,6 +44,7 @@ Table des matières
 
 * [Modèle logique ou relationnel](https://github.com/mroylem/archivist/wiki/Mod%C3%A8le-logique-ou-relationnel)
 * [Commentaire du modèle conceptuel](https://github.com/mroylem/archivist/wiki/Commentaire-du-mod%C3%A8le-conceptuel)
+* [Requêtes et vues SQL](https://github.com/mroylem/archivist/wiki/Requ%C3%AAtes-et-vues-SQL)
 
 ### Récupération et analyse de données existantes
 

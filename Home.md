@@ -8,14 +8,13 @@
 
 Ce travail est réalisé dans le cadre du cours Humanité Numérique I : Production et gestion des données à l'Université de Neuchâtel. Il a été effectué dans le cadre du Master en _Patrimoine régional et Humanité numérique_ ([informations ici](https://www.unine.ch/formation/patrimoine-regional-et-humanites-numeriques) ).
 
-Ce cours à pour objectif d'introduire les étudiants aux méthodes et outils numériques appliqués aux sciences humaines et plus particulièrement les sciences historiques. Ainsi, les étudiants sont amenées à développer des compétences dans la gestion de données (de base de données), mais également dans l'extraction de données dans un environnement du web sémantique (tel que DBpedia ou Wikidata) le tout appliqué dans un cas pratique d'étude historique de leur choix.
+Ce cours à pour objectif d'introduire les étudiants aux méthodes et outils numériques appliqués aux sciences humaines et plus particulièrement les sciences historiques. Ainsi, les étudiants sont amenées à développer des compétences dans la gestion de donnée, mais également dans l'extraction de data dans un environnement du web sémantique (tel que DBpedia ou Wikidata) le tout appliqué dans un cas pratique d'étude historique.
 
-C'est dans ce cadre que nous allons explorer l’évolution de la discipline archivistique aux XIXᵉ et XXᵉ siècles dans l’espace francophone. Nous allons donc nous intéresser plus à la Suisse, la Belgique, le Canada (Québec) et la France.
-
+Ainsi, pour notre projet, nous allons explorer l’évolution de la discipline archivistique aux XIXᵉ et XXᵉ siècles dans l’espace francophone. Nous nous intéresserons principalement à la Suisse, la Belgique, le Canada (Québec) et la France.
 
 ## Méthodologie
 
-Vous trouverez les points importants que nous avons suivis pour la réalisation de ce projet ci-dessous : 
+Vous trouverez les points importants suivis pour la réalisation de ce projet ci-dessous : 
 
 * Création d'un wiki sur GitHub avec une table des matières renvoyant aux différentes pages du projet.
 * Identification des sources numériques et catalogage des informations
@@ -28,8 +27,6 @@ Vous trouverez les points importants que nous avons suivis pour la réalisation 
 * Import des données avec SQLite et DBeaver
 
 Vous pouvez retrouver la page explicative des consignes reçues pour la réalisation de notre dossier [ici](https://github.com/mroylem/archivist/wiki/Objectifs-du-cours)
-
-
 
 ## Système d'information
 

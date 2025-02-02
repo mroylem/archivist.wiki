@@ -12,7 +12,7 @@ Nous souhaitons mettre en évidence la temporalité de chacun des emplois de nos
 
 ### Code pour la vue "_person_employment_occupation_"
 
-``
+```
 SELECT 
     p.pk_person AS person_id,
     p.name AS person_name,

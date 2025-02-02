@@ -52,7 +52,7 @@ WHERE {
 
 ORDER BY ?person
 ```
-##  Distribution dans le temps des années des décès des archivistes
+##   Répartition des années de décès des archivistes au fil des ans
 
 Nous avons un effectif de 91 personnes à étudier. 
 

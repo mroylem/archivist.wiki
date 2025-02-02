@@ -35,6 +35,7 @@ LEFT JOIN
 LEFT JOIN
     organisation org ON e.fk_organisation = org.pk_organisation
 ```
+Vous trouverez le document csv pour cette requête ici : Sql_view_person_eployment_occupation.csv
 
 ***
 ## Deuxième requête SQL - Naissance

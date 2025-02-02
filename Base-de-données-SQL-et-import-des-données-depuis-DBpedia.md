@@ -124,3 +124,5 @@ Cette requête a été pensée pour correspondre à notre table _person_ dans no
 * Date du décès
 * Genre
 * Nationalité
+
+Par manque de temps, seulement la table _person_ a été importée de cette manière.

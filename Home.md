@@ -49,3 +49,4 @@ Table des matières
 
 * [DBpedia_explorer](https://github.com/mroylem/archivist/wiki/DBpedia_explorer)
 * [Base de donnée SQL et Import des données DBpedia](https://github.com/mroylem/archivist/wiki/Base-de-donn%C3%A9es-SQL-et-import-des-donn%C3%A9es-depuis-DBpedia)
+* [Visualiser les données de DBpedia](https://github.com/mroylem/archivist/wiki/Visualiser-les-donn%C3%A9es-de-DBpedia)

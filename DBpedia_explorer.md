@@ -323,7 +323,11 @@ WHERE
 }
 
 ```
-### **9ème requête**
+
+***
+## Importation dans notre base de donnée : Table _person_
+
+###  **9ème requête**
 
 Afin d'exporter notre requête au format CSV et de l'intégrer dans notre base de données, nous avons voulu afficher la liste des archivistes, leur genre, leur nationalité et leur date de décès. De la même manière que cela apparait dans notre table _Person_.
 

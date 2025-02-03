@@ -1,6 +1,6 @@
 # Problématique
 
-L’archivistique, une discipline ancienne, a connu une transformation au XIXe siècle et s’est développée, structurée et institutionnalisée tout au long de l’ère contemporaine. Nous nous concentrerons sur la francophonie, en particulier en Suisse, en Belgique, au Canada (Québec) et en France.
+L’archivistique a connu une transformation au XIXe siècle et s’est développée, structurée et institutionnalisée tout au long de l’ère contemporaine. Nous nous concentrerons sur la francophonie, en particulier en Suisse, en Belgique, au Canada (Québec) et en France.
 
 Ce projet vise à tracer un portrait de l’évolution de la discipline archivistique en adoptant une approche exploratoire et prosopographique, enrichie d'une perspective d'histoire sociale. Nous tenterons de proposer un modèle structurant le champ de l’archivistique, qui représente les positions relatives des agents, leurs affiliations institutionnelles ainsi que les relations entre ces organisations. Nous entreprendrons également une analyse de l’évolution de cette structure dans le temps. De plus, dans le cadre de l'approche prosopographique, nous recueillerons de manière systématique les caractéristiques des agents (genre, parcours académique, origines, publications, fonds, etc.) afin de constituer leurs profils biographiques et leur trajectoire professionnelle.
 

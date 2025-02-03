@@ -8,11 +8,11 @@ person(pk_person, name, gender, maiden name, death_date, nationaltiy)
 
 birth(pk_birth, date_of_birth,fk_person,fk_geographical_place)
 
-relantionship(fk_relantionship, nature, definition, fk_person1, fk_person2)
+relantionship(pk_relantionship, nature, definition, fk_person1, fk_person2)
 
 person_educations(pk_person_educations, fk_person, fk_education)
 
-education(fk_education, name, type, definition, fk_geographical_place)
+education(pk_education, name, type, definition, fk_geographical_place)
 
 employment_period(pk_employment_period, year_of_taking_office, year_of_ending_term, fk_person, fk_organisation, fk_occupation)
 

@@ -31,12 +31,12 @@ Vous trouverez les points importants suivis pour la réalisation de ce projet ci
 * Création d'une liste des informations disponible sur Wikidata
 * Création d'une documentation du code SPARQL utilisé pour récupéré les données sur Wikidata
 * Application et adaptation de 3 à 5 notebook Jupyter qui documente les analyses effectuées, avec au moins : 
-   **  Un notebook concernant la distribution de variable qualitative avec évolution dans le temps
-   **  Un notebook avec une analyse bivariée de variable qualitatives et test du Chi-2
-   **  Un notebook avec une analyse de réseau
+* > Un notebook concernant la distribution de variable qualitative avec évolution dans le temps
+* > Un notebook avec une analyse bivariée de variable qualitatives et test du Chi-2
+* >  Un notebook avec une analyse de réseau
 
 
-Vous pouvez retrouver la page explicative des consignes reçues pour la réalisation de notre dossier [ici](https://github.com/mroylem/archivist/wiki/Objectifs-du-cours)
+Vous pouvez retrouver la page explicative des consignes reçues pour la réalisation de notre dossier lors du premier semestre [ici] (https://github.com/mroylem/archivist/wiki/Objectifs-du-cours) et pour le second semestre [ici](https://moodle.unine.ch/mod/page/view.php?id=488555)
 
 ## Système d'information
 
@@ -61,3 +61,18 @@ Table des matières
 * [DBpedia_explorer](https://github.com/mroylem/archivist/wiki/DBpedia_explorer)
 * [Base de donnée SQL et Import des données DBpedia](https://github.com/mroylem/archivist/wiki/Base-de-donn%C3%A9es-SQL-et-import-des-donn%C3%A9es-depuis-DBpedia)
 * [Visualisation des données de DBpedia](https://github.com/mroylem/archivist/wiki/Visualisation-des-donn%C3%A9es-de-DBpedia)
+
+### Base de données RDF et information Wikidata
+* Export de la base de données compressé
+* Liste d'information présente sur Wikidata
+* Importation des données Wikidata - Code SPARQL
+
+### Notebook Jupyter
+* Distribution des naissances
+* Distribution de variable qualitative avec évolution dans le temps
+* Analyse bivariée de variables qualitatives et test du Chi-2
+* Analyse de réseaux
+
+### Résultats observés et analyses
+* Analyse des résultats obtenus
+

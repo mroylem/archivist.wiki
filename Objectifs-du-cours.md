@@ -47,7 +47,7 @@ un catalogue de questions de recherche et définition des objectifs du projet (c
 
 3. une documentation du code SPARQL utilisé pour récupérer les données de Wikidata (cf. [cet exemple](https://github.com/Sciences-historiques-numeriques/astronomers/blob/main/sparqlbooks/wdt_import_population.sparqlbook.md))
 
-4. Entre 3 à 5 notebooks Jupyter qui document les analyses effectuées, et notamment au moins:
+4 à 7. Entre 3 à 5 notebooks Jupyter qui document les analyses effectuées, et notamment au moins:
 
 * > 5. Un notebook concernant une distribution de variable qualitative avec évolution dans le temps (cf. [cet exemple](https://github.com/Sciences-historiques-numeriques/astronomers/blob/main/notebooks_jupyter/wikidata_exploration/wdt_distribution_continents_triplestore.ipynb))
 

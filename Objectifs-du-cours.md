@@ -1,4 +1,4 @@
-## Dossier en vue de l'évaluation interne notée
+## Dossier en vue de l'évaluation interne notée - Semestre I
 
 Cette page sert de rappel aux éléments présents dans le document intitulé ["**Dossier en vue de l'évaluation interne notée**"](https://moodle.unine.ch/mod/page/view.php?id=463995), que vous pouvez trouver sur le Moodle du cours Humanité Numérique I : Production et gestion des données.
 

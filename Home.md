@@ -36,7 +36,7 @@ Vous trouverez les points importants suivis pour la réalisation de ce projet ci
 * >  Un notebook avec une analyse de réseau
 
 
-Vous pouvez retrouver la page explicative des consignes reçues pour la réalisation de notre dossier lors du premier semestre [ici](https://github.com/mroylem/archivist/wiki/Objectifs-du-cours) et pour le second semestre [ici](https://moodle.unine.ch/mod/page/view.php?id=488555)
+Vous pouvez retrouver la page explicative des consignes reçues pour la réalisation de notre dossier lors du premier semestre [ici](https://github.com/mroylem/archivist/wiki/Objectifs-du-cours) et pour le second semestre [ici](https://github.com/mroylem/archivist/wiki/Objectifs-du-cours#dossier-en-vue-de-l%C3%A9valuation-interne-not%C3%A9e---semestre-ii)
 
 ## Système d'information
 

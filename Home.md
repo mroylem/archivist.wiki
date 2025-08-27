@@ -64,7 +64,7 @@ Table des matières
 
 ### Base de données RDF et information Wikidata
 * [Export de la base de données compressé ](https://github.com/mroylem/archivist/wiki/Export-de-la-base-de-donn%C3%A9es-compress%C3%A9)
-* Liste d'information présente sur Wikidata
+* [Liste des informations disponibles sur Wikidata ](https://github.com/mroylem/archivist/wiki/Liste-des-informations-disponisbles-sur-Wikidata)
 * Importation des données Wikidata - Code SPARQL
 
 ### Notebook Jupyter

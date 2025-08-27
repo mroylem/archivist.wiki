@@ -1,6 +1,6 @@
-## Liste contenant les informations sur les archivistes présents sur Wikidata
+## Liste contenant les informations sur les archivistes disponibles sur Wikidata
 
-Dataframe contenant notre liste d'information avec comme information : 
+Dataframe listant ces données sur notre population : 
 
 * personURI
 * personLabel

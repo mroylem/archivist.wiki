@@ -63,7 +63,7 @@ Table des matières
 * [Visualisation des données de DBpedia](https://github.com/mroylem/archivist/wiki/Visualisation-des-donn%C3%A9es-de-DBpedia)
 
 ### Base de données RDF et information Wikidata
-* Export de la base de données compressé
+* [Export de la base de données compressé ](https://github.com/mroylem/archivist/wiki/Export-de-la-base-de-donn%C3%A9es-compress%C3%A9)
 * Liste d'information présente sur Wikidata
 * Importation des données Wikidata - Code SPARQL
 

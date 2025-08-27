@@ -65,7 +65,7 @@ Table des matières
 ### Base de données RDF et information Wikidata
 * [Export de la base de données compressé ](https://github.com/mroylem/archivist/wiki/Export-de-la-base-de-donn%C3%A9es-compress%C3%A9)
 * [Liste des informations disponibles sur Wikidata ](https://github.com/mroylem/archivist/wiki/Liste-des-informations-disponisbles-sur-Wikidata)
-* [Importation des données Wikidata - SPARQL](https://github.com/mroylem/archivist/wiki/Importation-des-donn%C3%A9es-Wikidata-%E2%80%90-Code-SPARQL)
+* [Importation des données Wikidata - SPARQL](https://github.com/mroylem/archivist/wiki/Importation-des-donn%C3%A9es-Wikidata-%E2%80%90-SPARQL)
 
 ### Notebook Jupyter
 * Distribution des naissances

@@ -70,7 +70,7 @@ Table des matières
 ### Notebooks Jupyter
 * [Distribution des naissances](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_distribution_naissances_triplestore.ipynb)
 * [Distribution de variable qualitative avec évolution dans le temps](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_distribution_continents_triplestore.ipynb)
-* [Analyse bivariée de variables qualitatives et test du Chi-2](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/data/persons_organisations_from_organisations.csv)
+* [Analyse bivariée de variables qualitatives et test du Chi-2](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_bivariee_generations_continents_triplestore.ipynb)
 * [Analyse de réseaux](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_organisations_networks.ipynb)
 
 ### Résultats observés et analyses

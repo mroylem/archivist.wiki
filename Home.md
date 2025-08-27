@@ -68,7 +68,7 @@ Table des matières
 * [Importation des données Wikidata - SPARQL](https://github.com/mroylem/archivist/wiki/Importation-des-donn%C3%A9es-Wikidata-%E2%80%90-SPARQL)
 
 ### Notebooks Jupyter
-* [Distribution des naissances(https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_distribution_naissances_triplestore.ipynb)
+* [Distribution des naissances](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_distribution_naissances_triplestore.ipynb)
 * [Distribution de variable qualitative avec évolution dans le temps](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_distribution_continents_triplestore.ipynb)
 * [Analyse bivariée de variables qualitatives et test du Chi-2](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/data/persons_organisations_from_organisations.csv)
 * [Analyse de réseaux](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_organisations_networks.ipynb)

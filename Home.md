@@ -73,6 +73,6 @@ Table des matières
 * [Analyse bivariée de variables qualitatives et test du Chi-2](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_bivariee_generations_continents_triplestore.ipynb)
 * [Analyse de réseaux](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/wdt_organisations_networks.ipynb)
 
-### Résultats observés et analyses
+### Résultats observés et analysés
 * Analyse des résultats obtenus
 

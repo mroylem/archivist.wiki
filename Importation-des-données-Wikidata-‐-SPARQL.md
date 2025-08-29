@@ -1,6 +1,6 @@
 ## Liste des sparqlbooks
 
-Nous avons importés un certains nombre de données depuis Wikidata dans notre serveur Allegrograph. 
+Nous avons importé un certain nombre de données depuis Wikidata dans notre serveur Allegrograph.
 
 Vous trouverez ci-dessous un sparqlbook pour chaque importation au format markdown.
 
@@ -12,18 +12,18 @@ Vous trouverez ci-dessous un sparqlbook pour chaque importation au format markdo
 
 > [Import population](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/books/wdt_import_population.sparqlbook.md)
 
-* Nous avons ensuite importer les nationalités. 
+* Nous avons ensuite importé les nationalités. 
 
 > [Import citizenships](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/books/wdt_import_citizenships.sparqlbook.md)
 
-* Puis nous nous sommes focaliser sur les métiers ou occupations des archivistes. Exemple : un archiviste et également professeur d'histoire.)
+* Puis nous nous sommes focalisé sur les métiers ou occupations des archivistes. Exemple : un archiviste est également professeur d'histoire.)
 
 > [Import occupation](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/books/wdt_wikidata_occupations.sparqlbook.md)
 
-* Puis nous avons importer les thèmes ou domaine d'études spécialisé de notre population
+* Puis nous avons importé les thèmes ou domaines d'études spécialisés de notre population
 
 >  [Import fields of activity of persons](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/books/wdt_import_fields.sparqlbook.md)
 
-* Enfin, nous avons importer plusieurs données d'un coup, notamment pour la réalisation des notebooks d'analyse bivariée et d'analyse de réseau.
+* Enfin, nous avons importé plusieurs données d'un coup, notamment pour la réalisation des notebooks d'analyse bivariée et d'analyse de réseau.
 
 > [Import employers / merberships / educational organizations](https://github.com/mroylem/archivist/blob/main/sparqlnotebook/books/wdt_import_relationships_to_organisations.sparqlbook.md)

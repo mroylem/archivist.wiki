@@ -76,5 +76,5 @@ Table des matières
 ### Résultats observés et analysés
 * [La répartition de la population d'archivistes au XXème siècle](https://github.com/mroylem/archivist/blob/main/La%20r%C3%A9partition%20de%20la%20population%20d'archivistes%20au%20XX%C3%A8me%20si%C3%A8cle.md)
 * [La répartition du genre des archivistes entre le début et le milieu du XXème siècle](https://github.com/mroylem/archivist/blob/main/La%20r%C3%A9partition%20du%20genre%20des%20archivistes%20entre%20le%20d%C3%A9but%20et%20le%20milieu%20du%20XX%C3%A8me%20si%C3%A8cle.md)
-* [Exploration des fonctions et professions de la population d'archiviste
+* [Exploration des professions au sein de la population d'archiviste
 ](https://github.com/mroylem/archivist/blob/main/Exploration%20des%20fonctions%20et%20professions%20de%20notre%20population.md)

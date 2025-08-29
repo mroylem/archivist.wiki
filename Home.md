@@ -31,9 +31,9 @@ Vous trouverez les points importants suivis pour la réalisation de ce projet ci
 * Création d'une liste des informations disponible sur Wikidata
 * Création d'une documentation du code SPARQL utilisé pour récupéré les données sur Wikidata
 * Application et adaptation de 3 à 5 notebook Jupyter qui documente les analyses effectuées, avec au moins : 
-* > Un notebook concernant la distribution de variable qualitative avec évolution dans le temps
-* > Un notebook avec une analyse bivariée de variable qualitatives et test du Chi-2
-* >  Un notebook avec une analyse de réseau
+- > Un notebook concernant la distribution de variable qualitative avec évolution dans le temps
+- > Un notebook avec une analyse bivariée de variable qualitatives et test du Chi-2
+- > Un notebook avec une analyse de réseau
 
 
 Vous pouvez retrouver la page explicative des consignes reçues pour la réalisation de notre dossier lors du premier semestre [ici](https://github.com/mroylem/archivist/wiki/Objectifs-du-cours) et pour le second semestre [ici](https://github.com/mroylem/archivist/wiki/Objectifs-du-cours#dossier-en-vue-de-l%C3%A9valuation-interne-not%C3%A9e---semestre-ii)

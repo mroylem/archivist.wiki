@@ -27,12 +27,12 @@ Vous trouverez les points importants suivis pour la réalisation de ce projet ci
 * Import des données avec SQLite et DBeaver.
 * Création d'une base de donnée RDF sur le serveur Allegrograph.
 * Import des données de Wikidata sur le serveur Allegrograph.
-* Export de sa base de donnée sur un dépôt GitHub.
-* Création d'une liste des informations disponible sur Wikidata
-* Création d'une documentation du code SPARQL utilisé pour récupéré les données sur Wikidata
-* Application et adaptation de 3 à 5 notebook Jupyter qui documente les analyses effectuées, avec au moins : 
+* Export de sa base de données sur un dépôt GitHub.
+* Création d'une liste des informations disponibles sur Wikidata
+* Création d'une documentation du code SPARQL utilisé pour récupérer les données sur Wikidata
+* Application et adaptation de 3 à 5 notebook Jupyter qui documentent les analyses effectuées, avec au moins : 
 - > Un notebook concernant la distribution de variable qualitative avec évolution dans le temps
-- > Un notebook avec une analyse bivariée de variable qualitatives et test du Chi-2
+- > Un notebook avec une analyse bivariée de variable qualitative et test du Chi-2
 - > Un notebook avec une analyse de réseau
 
 

@@ -9,7 +9,7 @@ Nous allons approfondir l’étude des relations entre les agents pour mieux com
 
 ***
 
-* Etaient-ils forcément européen ?
+* Étaient-ils forcément européens ?
 
 * Y a-t-il eu, entre le XIXe et le XXe siècle, une période où l’intérêt pour le domaine des archives a connu un pic ?
 
